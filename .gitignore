@@ -3,4 +3,4 @@ __pycache__/
 *.bak
 .venv/
 .vscode/
-.agent/
+.agent
