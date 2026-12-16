@@ -1,0 +1,96 @@
+{
+  "next_item_id": 14,
+  "items": [
+    {
+      "item_id": 1,
+      "name": "Tuwo Shinkafa with Miyan Kuka",
+      "category": "Northern Dish",
+      "price": 2500.0,
+      "available": true
+    },
+    {
+      "item_id": 2,
+      "name": "Tuwo Masara with Miyan Taushe",
+      "category": "Northern Dish",
+      "price": 2200.0,
+      "available": true
+    },
+    {
+      "item_id": 3,
+      "name": "Dambu Nama",
+      "category": "Northern Dish",
+      "price": 3000.0,
+      "available": true
+    },
+    {
+      "item_id": 4,
+      "name": "Masa",
+      "category": "Northern Dish",
+      "price": 1200.0,
+      "available": true
+    },
+    {
+      "item_id": 5,
+      "name": "Waina",
+      "category": "Northern Dish",
+      "price": 1200.0,
+      "available": true
+    },
+    {
+      "item_id": 6,
+      "name": "Suya",
+      "category": "Grill",
+      "price": 2000.0,
+      "available": true
+    },
+    {
+      "item_id": 7,
+      "name": "Kilishi",
+      "category": "Grill",
+      "price": 3500.0,
+      "available": true
+    },
+    {
+      "item_id": 8,
+      "name": "Fura da Nono",
+      "category": "Drink",
+      "price": 1500.0,
+      "available": true
+    },
+    {
+      "item_id": 9,
+      "name": "Kunun Zaki",
+      "category": "Drink",
+      "price": 800.0,
+      "available": true
+    },
+    {
+      "item_id": 10,
+      "name": "Zobo",
+      "category": "Drink",
+      "price": 700.0,
+      "available": true
+    },
+    {
+      "item_id": 11,
+      "name": "Jollof Rice",
+      "category": "Rice",
+      "price": 2500.0,
+      "available": true
+    },
+    {
+      "item_id": 12,
+      "name": "Fried Rice",
+      "category": "Rice",
+      "price": 2800.0,
+      "available": true
+    },
+    {
+      "item_id": 13,
+      "name": "Pounded Yam with Egusi",
+      "category": "Swallow",
+      "price": 3500.0,
+      "available": true
+    }
+  ]
+}
